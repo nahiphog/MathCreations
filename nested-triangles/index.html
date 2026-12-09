@@ -9,8 +9,8 @@
       try { document.documentElement.dataset.theme = localStorage.getItem('triangle-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
       catch { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
     </script>
-    <script type="module" crossorigin src="./assets/index-DNvLUqh_.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CTcsRQo5.css">
+    <script type="module" crossorigin src="./assets/index-BIlgrwHj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BU_xhe7c.css">
   </head>
   <body>
     <header class="header">
@@ -33,15 +33,17 @@
           <div class="step-controls"><button id="previous" type="button" aria-label="Previous stage" disabled>−</button><span>Step through with <kbd>←</kbd> <kbd>→</kbd></span><button id="next" type="button" aria-label="Next stage">+</button></div>
         </section>
         <section class="panel metrics" aria-labelledby="metrics-title">
-          <div class="section-title"><h2 id="metrics-title">By the numbers</h2><span>LIVE</span></div>
-          <dl>
-            <div class="orientation"><dt>Outer orientation<small>Odd ↑ · Even ↓</small></dt><dd id="orientation">↑ Pointing Up</dd></div>
-            <div><dt><i class="vertex-key"></i>Vertices<small>3n</small></dt><dd id="vertices">3</dd></div>
-            <div><dt>Edges<small>6n − 3</small></dt><dd id="edges">3</dd></div>
-            <div><dt>Minimal regions<small>3n − 2</small></dt><dd id="regions">1</dd></div>
-            <div><dt>Circumradius<small>2<sup>n − 1</sup></small></dt><dd><span id="radius">1</span><span class="unit">×</span></dd></div>
-          </dl>
-          <p class="metric-note">Exact construction counts, including details too small to display.</p>
+          <div class="section-title"><h2 id="metrics-title">By the numbers</h2></div>
+          <p id="table-help" class="metric-note">Click any value to hide or reveal it.</p>
+          <table class="numbers-table" aria-labelledby="metrics-title" aria-describedby="table-help">
+            <thead><tr>
+              <th scope="col">Stage<span>(n)</span></th>
+              <th scope="col">Side length of outer triangle<span>(L)</span></th>
+              <th scope="col">Perimeter<span>(P)</span></th>
+              <th scope="col">Number of triangles<span>(T)</span></th>
+            </tr></thead>
+            <tbody id="numbers-body"></tbody>
+          </table>
         </section>
         <section class="insight"><span class="insight-icon" aria-hidden="true">↗</span><div><h2>A simple rule. Endless growth.</h2><p>Flip the triangle and double its radius. Every old corner becomes the midpoint of a new edge.</p><span class="recurrence">R<sub>n</sub> = 2R<sub>n−1</sub></span></div></section>
       </aside>
