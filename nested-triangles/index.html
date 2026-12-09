@@ -9,8 +9,8 @@
       try { document.documentElement.dataset.theme = localStorage.getItem('triangle-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
       catch { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
     </script>
-    <script type="module" crossorigin src="./assets/index-Uzt9KHIO.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DlIqW4bg.css">
+    <script type="module" crossorigin src="./assets/index-DrMzBeYk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-HeDJrApP.css">
   </head>
   <body>
     <header class="header">
@@ -20,6 +20,7 @@
     <main>
       <section class="visualization" aria-label="Interactive triangle visualization">
         <div class="canvas-heading"><span class="live-dot"></span> RECURSIVE CONSTRUCTION <span class="view-tag">FIXED SCALE · AREA ×4</span></div>
+        <h2 id="figure-stage" class="figure-stage">Stage 1</h2>
         <div class="canvas-wrap"><canvas id="geometry" role="img" aria-label="Stage 1: one upward-pointing equilateral triangle.">Your browser needs canvas support to display the triangles. All construction metrics are available below.</canvas></div>
         <div class="canvas-footer"><span><i class="vertex-key"></i> Vertices <i class="edge-key"></i> Edges</span><span>Fixed scale · larger stages extend beyond the view</span></div>
       </section>
