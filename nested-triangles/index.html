@@ -9,8 +9,8 @@
       try { document.documentElement.dataset.theme = localStorage.getItem('triangle-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
       catch { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
     </script>
-    <script type="module" crossorigin src="./assets/index-epxK89sw.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BU_xhe7c.css">
+    <script type="module" crossorigin src="./assets/index-Uzt9KHIO.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DlIqW4bg.css">
   </head>
   <body>
     <header class="header">
@@ -31,6 +31,12 @@
           <input id="stage" type="range" min="1" max="10" step="1" value="1" aria-valuetext="Stage 1 of 10" />
           <div class="range-labels" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div>
           <div class="step-controls"><button id="previous" type="button" aria-label="Previous stage" disabled>−</button><span>Step through with <kbd>←</kbd> <kbd>→</kbd></span><button id="next" type="button" aria-label="Next stage">+</button></div>
+          <div class="size-control">
+            <div class="size-heading"><label for="starting-area">Starting triangle size</label><output id="area-value" for="starting-area">3%</output></div>
+            <p id="area-help" class="metric-note">Stage 1 area, as a percentage of the original size.</p>
+            <input id="starting-area" type="range" min="0.1" max="100" step="0.1" value="3" aria-describedby="area-help" />
+            <div class="size-footer"><span>0.1% – 100%</span><button id="original-size" type="button">Original size</button></div>
+          </div>
         </section>
         <section class="panel metrics" aria-labelledby="metrics-title">
           <div class="section-title"><h2 id="metrics-title">By the numbers</h2></div>
